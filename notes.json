@@ -1,0 +1,12 @@
+[
+    {
+        "note_id": 1,
+        "title": "python",
+        "text": "Practice Python OOP concepts."
+    },
+    {
+        "note_id": 2,
+        "title": "College",
+        "text": "Complete pending assignments."
+    }
+]
